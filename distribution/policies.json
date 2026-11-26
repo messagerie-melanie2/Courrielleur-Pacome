@@ -215,7 +215,7 @@
 				"webapps@developpement-durable.fr": {
 					"shortcuts": {
 						"BnumHome": true,
-						"PSIN": true,
+						"PSIN": false,
 						"Pegase": true,
 						"Bnum": true
 					}
