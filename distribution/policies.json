@@ -200,6 +200,14 @@
 				"Value": 2,
 				"Status": "default"
 			},
+			"mailnews.mark.message.read.auto": {
+				"Value": true,
+				"Status": "default"
+			},
+			"mail.quota.mainwindow_threshold.show": {
+				"Value": 0,
+				"Status": "default"
+			},
 			"courrielleur.version": {
 				"Value": "153.2.0.2",
 				"Status": "locked"
