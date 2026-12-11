@@ -145,9 +145,8 @@ function ValiderAuth() {
   param += "&extver=" + encodeURIComponent(PacomeUtils.version);
 
   // Bug mantis 0004135: Traces incontournables avec uid et version du courrielleur*
-  // #9325 TODO récupérer numéro de version autrement
-  const cm2ver = "140.2.1.8"//Services.prefs.getCharPref("courrielleur.version", "");
-  param += "&cm2ver=" + cm2ver;
+  const cm2ver = Services.appinfo.version || Services.prefs.getCharPref("courrielleur.version", "");
+  param += "&cm2ver=" + encodeURIComponent(cm2ver);
   //org
   const org = GetOrgForUid(uid);
   param += "&org=" + org;

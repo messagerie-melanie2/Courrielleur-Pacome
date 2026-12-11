@@ -201,7 +201,7 @@
 				"Status": "default"
 			},
 			"mailnews.mark.message.read.auto": {
-				"Value": true,
+				"Value": false,
 				"Status": "default"
 			},
 			"mail.quota.mainwindow_threshold.show": {

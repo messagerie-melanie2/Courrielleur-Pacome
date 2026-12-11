@@ -1191,7 +1191,8 @@ export const PacomeAuthUtils = {
     let param = "op=verifmdp&uid=" + encodeURIComponent(uid);
     param += "&mdp=" + encodeURIComponent(mdp);
     param += "&extver=" + encodeURIComponent(PacomeUtils.version);
-    param += "&cm2ver=140.2.1.8";
+    const cm2ver = Services.appinfo.version || Services.prefs.getCharPref("courrielleur.version", "");
+    param += "&cm2ver=" + encodeURIComponent(cm2ver);
     param += "&org=";
 
     const _this = this;
