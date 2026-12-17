@@ -45,6 +45,9 @@
 			},
 			"cloud@johannes-endres.de": {
 				"installation_mode": "force_installed"
+			},
+			"localfolder@philoux.eu": {
+				"installation_mode": "force_installed"
 			}
 		},
 		"Preferences": {
